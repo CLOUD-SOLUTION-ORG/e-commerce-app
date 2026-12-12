@@ -27,7 +27,7 @@ configMapGenerator:
 images:
   - name: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/agent
     newTag: "16"
-  - name: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/chatbot
-    newTag: "17"
+  - name: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/chatbot
+    newTag: "latest"
   - name: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/mcp
     newTag: "10"
