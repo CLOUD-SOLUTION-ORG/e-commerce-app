@@ -1,4 +1,4 @@
-# Currency service (C++) - converts prices
+﻿# Currency service (C++) - converts prices
 apiVersion: v1
 kind: Service
 metadata:
@@ -34,7 +34,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: currency
-          image: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/currency:latest
+          image: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/currency:latest
           ports:
             - name: grpc
               containerPort: 7001

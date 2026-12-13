@@ -1,4 +1,4 @@
-# Image provider (nginx) - product images
+﻿# Image provider (nginx) - product images
 apiVersion: v1
 kind: Service
 metadata:
@@ -34,7 +34,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: image-provider
-          image: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/image-provider:latest
+          image: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/image-provider:latest
           ports:
             - name: http
               containerPort: 8081

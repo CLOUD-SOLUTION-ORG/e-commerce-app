@@ -1,4 +1,4 @@
-# Accounting service (.NET) - consumes Kafka orders, writes to PostgreSQL
+﻿# Accounting service (.NET) - consumes Kafka orders, writes to PostgreSQL
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -19,7 +19,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: accounting
-          image: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/accounting:latest
+          image: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/accounting:latest
           envFrom:
             - configMapRef:
                 name: app-env

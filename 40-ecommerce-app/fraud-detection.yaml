@@ -1,4 +1,4 @@
-# Fraud detection service (Kotlin) - consumes Kafka orders
+﻿# Fraud detection service (Kotlin) - consumes Kafka orders
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -19,7 +19,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: fraud-detection
-          image: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/fraud-detection:latest
+          image: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/fraud-detection:latest
           envFrom:
             - configMapRef:
                 name: app-env

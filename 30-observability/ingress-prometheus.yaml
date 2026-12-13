@@ -1,7 +1,7 @@
-# https://prometheus.digitalwitch.online -> prometheus (protected by NGINX basic auth, Secret "basic-auth")
+# https://prometheus.kingcloud.store -> prometheus (protected by NGINX basic auth, Secret "basic-auth")
 #
 # F5 NGINX mergeable Ingresses:
-#   master = host + TLS certificate (issuer letsencrypt-prod-mergeable)
+#   master = host + TLS certificate (issuer letsencrypt-prod)
 #   minion = the "/" path + basic auth
 # cert-manager's ACME challenge Ingress joins as another minion WITHOUT basic
 # auth, so Let's Encrypt can validate the domain.
@@ -17,15 +17,15 @@ metadata:
     nginx.org/ssl-redirect: "false"
     # HSTS: after the first HTTPS visit, browsers always use HTTPS for this host
     nginx.org/hsts: "true"
-    cert-manager.io/cluster-issuer: letsencrypt-prod-mergeable
+    cert-manager.io/cluster-issuer: letsencrypt-prod
 spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - prometheus.digitalwitch.online
+        - prometheus.kingcloud.store
       secretName: prometheus-tls
   rules:
-    - host: prometheus.digitalwitch.online
+    - host: prometheus.kingcloud.store
 ---
 apiVersion: networking.k8s.io/v1
 kind: Ingress
@@ -39,7 +39,7 @@ metadata:
 spec:
   ingressClassName: nginx
   rules:
-    - host: prometheus.digitalwitch.online
+    - host: prometheus.kingcloud.store
       http:
         paths:
           - path: /

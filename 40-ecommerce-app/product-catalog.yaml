@@ -1,4 +1,4 @@
-# Product catalog service (Go) - products from PostgreSQL
+﻿# Product catalog service (Go) - products from PostgreSQL
 apiVersion: v1
 kind: Service
 metadata:
@@ -34,7 +34,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: product-catalog
-          image: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/product-catalog:latest
+          image: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/product-catalog:latest
           ports:
             - name: grpc
               containerPort: 3550
