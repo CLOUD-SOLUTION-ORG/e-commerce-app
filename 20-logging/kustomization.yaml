@@ -14,5 +14,3 @@ resources:
 # Secret "basic-auth" (for logs.kingcloud.store) is NOT stored in Git -
 # create it with create-secrets.sh.
 
-# Image tags - updated automatically by the ecommerce-final-project pipeline
-image: opensearchproject/opensearch:3.7.0
