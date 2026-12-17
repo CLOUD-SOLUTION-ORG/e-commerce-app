@@ -47,7 +47,7 @@ images:
   - name: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/ad
     newTag: "latest"
   - name: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/cart
-    newTag: ":latest"
+    newTag: "latest"
   - name: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/checkout
     newTag: "latest"
   - name: 981781037721.dkr.ecr.eu-north-1.amazonaws.com/ecomerce/currency
